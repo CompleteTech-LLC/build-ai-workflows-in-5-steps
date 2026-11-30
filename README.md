@@ -1,45 +1,45 @@
-<div align="center">
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="build-ai-workflows-in-5-steps by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
 
-<img src="assets/completetech_logo.jpg" alt="CompleteTech LLC" width="220"/>
+<!-- showcase:nav:start -->
+**CompleteTech LLC** · [All repositories](https://github.com/CompleteTech-LLC) · [Contributing](https://github.com/CompleteTech-LLC/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # Build AI Workflows in 5 Steps
 
-**A CompleteTech LLC lesson — from goal image to executable workflow code, in one notebook, any AI provider.**
+<!-- showcase:badges:start -->
+![Language Python](https://img.shields.io/badge/language-Python-1E3A8A)
+![Type Tutorial](https://img.shields.io/badge/type-Tutorial-005ADD)
+![License MIT](https://img.shields.io/badge/license-MIT-64748B)
+<!-- showcase:badges:end -->
 
-![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
-![License MIT](https://img.shields.io/badge/license-MIT-green)
-![Providers](https://img.shields.io/badge/providers-Claude%20%7C%20GPT%20%7C%20Gemini-8A2BE2)
-![Notebook](https://img.shields.io/badge/format-Jupyter-F37626?logo=jupyter&logoColor=white)
-
-<br/>
-
-<img src="assets/target_dashboard.png" alt="Tax Readiness and Financial Health Scorecard — the target output of the lesson" width="820"/>
-
-<br/><br/>
-
-1. The notebook starts with this target dashboard: a financial health scorecard for a fictional restaurant.
-
-<br/><br/>
-
-<a href="assets/source_financial_pack.pdf">
-  <img src="assets/source_financial_pack_preview.png" alt="Preview of the example source PDF used in the notebook" width="560"/>
-</a>
-
-<br/><br/>
-
-2. Then it loads the built-in source document: a synthetic one-page financial pack for Sample Bistro &amp; Co. Click the preview to open the full PDF.
-
-<br/><br/>
-
-<img src="assets/reference_workflow.png" alt="Reference workflow flowchart — 4 phases from source intake through insight delivery" width="480"/>
-
-<br/><br/>
-
-3. Then the AI designs a workflow that explains how to get from the source document to the target dashboard.
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=4e194dd311fadba29e535e3edb95dd9f564c8d5aee41be64f7a8032bd80b4f8c -->
+**Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.**
+<!-- showcase:tagline:end -->
 
 </div>
 
 ---
+
+## About
+
+**A CompleteTech LLC lesson — from goal image to executable workflow code, in one notebook, any AI provider.**
+
+
+[Open the lesson notebook](build_ai_workflows_in_5_steps.ipynb) · [Quick Start](#quick-start)
+
+1. Start with the [target financial scorecard](assets/target_dashboard.png) for a fictional restaurant.
+2. Load the synthetic [source PDF](assets/source_financial_pack.pdf) or view its [one-page preview](assets/source_financial_pack_preview.png).
+3. Compare the generated workflow with the [reference flowchart source](assets/reference_workflow.mmd).
+
+![Reference workflow from source intake through insight delivery](assets/reference_workflow.png)
+
 
 This repository is a teaching notebook about a repeatable AI workflow design method, not a restaurant-finance product. The shipped example is just the lesson vehicle: a messy synthetic restaurant financial PDF goes in, a target scorecard image defines the end state, and the AI learns to design the transformation between them.
 
@@ -47,7 +47,47 @@ Watch an AI read the goal image, then the source document, then decompose the tr
 
 If you want to follow the exact built-in example before swapping in your own files, open the lesson's default source PDF: [assets/source_financial_pack.pdf](assets/source_financial_pack.pdf).
 
-## The default example
+## Install
+
+```bash
+# 1. Clone
+git clone https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps.git
+cd build-ai-workflows-in-5-steps
+
+# 2. Install the lesson dependencies in a local environment
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt ipykernel
+```
+
+## Quick Start
+
+Copy the template to `.env` and enter a key for one provider.
+
+```bash
+cp .env.example .env
+```
+
+Open [the notebook](build_ai_workflows_in_5_steps.ipynb) in VS Code or Jupyter. Select the Python kernel from `.venv` and run the cells in order. Review the provider and model in the setup cell before running it. The notebook can select a provider from the available keys, and the setup cell lets you choose one explicitly.
+
+## Usage
+
+Open the notebook, scroll to **Cell 7 — YOUR INPUTS**, and change the two paths:
+
+```python
+TARGET_IMAGE = "path/to/your-goal.png"
+SOURCE_DOC   = "path/to/your-source.pdf"
+```
+
+Re-run. The whole workflow retargets. Try:
+
+- A Slack thread screenshot + a meeting transcript → action-item extractor
+- A finished report PDF + raw interview notes → report-drafting workflow
+- A filled-out form screenshot + a source database dump → form-filling agent
+
+## Notes
+
+### The default example
 
 - **Goal:** a financial health and tax-readiness dashboard image in [assets/target_dashboard.png](assets/target_dashboard.png)
 - **Source:** a synthetic one-page financial pack for **Sample Bistro & Co.** in [assets/source_financial_pack.pdf](assets/source_financial_pack.pdf)
@@ -55,38 +95,18 @@ If you want to follow the exact built-in example before swapping in your own fil
 
 The notebook deliberately uses a source document with realistic friction: non-calendar fiscal periods, negative revenue conventions, ambiguous line items like owner salary, and messy PDF extraction. Those edge cases are part of the lesson, because they force the AI to surface judgment points instead of pretending the input is clean.
 
-## What you'll learn
+### What you'll learn
 
 1. **Context Priming** — load your goal and source into the AI in stages
 2. **Task Decomposition** — have the AI design a repeatable workflow with a structured execution contract
 3. **Visual Workflow Design** — render the workflow as a Mermaid diagram
 4. **Workflow Crystallization** — turn the workflow into executable code so future runs skip the expensive AI calls
 
-## Audience
+### Audience
 
 Total beginners (no Python experience) through experienced developers. The notebook ships with a collapsed adapter cell and inline "under the hood" sidebars so both audiences can get value from the same file.
 
-## Quickstart
-
-```bash
-# 1. Clone
-git clone https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps.git
-cd build-ai-workflows-in-5-steps
-
-# 2. Create your .env from the template
-cp .env.example .env
-# then open .env and paste your API key for ONE provider
-
-# 3. Open the notebook in VS Code or Jupyter
-code build_ai_workflows_in_5_steps.ipynb
-# or: jupyter lab build_ai_workflows_in_5_steps.ipynb
-
-# 4. Run All
-```
-
-The notebook auto-detects which provider you have a key for and uses it. No other configuration required.
-
-## What you need
+### What you need
 
 - **Python 3.10+**
 - **One API key** from Anthropic, OpenAI, or Google (not all three)
@@ -94,27 +114,19 @@ The notebook auto-detects which provider you have a key for and uses it. No othe
 
 ### Getting an API key
 
-| Provider | Where to sign up | Free tier? |
-|---|---|---|
-| **Anthropic** (Claude) | https://console.anthropic.com/settings/keys | $5 trial credit |
-| **OpenAI** (GPT) | https://platform.openai.com/api-keys | Pay-as-you-go |
-| **Google** (Gemini) | https://aistudio.google.com/apikey | Yes — generous free tier, no credit card |
+| Provider | Key setup |
+|---|---|
+| Anthropic (Claude) | [Anthropic Console](https://console.anthropic.com/settings/keys) |
+| OpenAI (GPT) | [OpenAI Platform](https://platform.openai.com/api-keys) |
+| Google (Gemini) | [Google AI Studio](https://aistudio.google.com/apikey) |
 
-**Recommended starting point:** Google AI Studio. Free key in under 60 seconds, no credit card.
+### Models and usage
 
-## Default models (latest flagships, April 2026)
+The lesson's checked-in defaults are `claude-opus-4-6`, `gpt-5.4`, and `gemini-3.1-pro-preview`. Change `PROVIDER` and `MODEL` in the setup cell if your account needs a different model. Model availability, rates, and trial terms depend on your provider and account. Check those before running the notebook. Its built-in rate table is a snapshot used for estimates.
 
-| Provider | Model | Input / Output ($/M tok) |
-|---|---|---|
-| Anthropic | `claude-opus-4-6` | $5.00 / $25.00 |
-| OpenAI | `gpt-5.4` | $2.50 / $15.00 |
-| Google | `gemini-3.1-pro-preview` | $2.00 / $12.00 |
+### Repo layout
 
-Running the whole notebook once costs roughly **$0.10–$0.50** at flagship-tier. You can swap in cheaper mid-tier models by passing `AIClient("anthropic", model="claude-haiku-4-5")` in Cell 6.
-
-## Repo layout
-
-```
+```text
 build-ai-workflows-in-5-steps/
 ├── build_ai_workflows_in_5_steps.ipynb   # the lesson, 29 cells
 ├── README.md                              # you are here
@@ -135,22 +147,9 @@ build-ai-workflows-in-5-steps/
     └── README.md                          # how to use the build scripts
 ```
 
-## Using your own files
+See the [build and asset notes](scripts/README.md) to regenerate the notebook or its example files.
 
-Open the notebook, scroll to **Cell 7 — YOUR INPUTS**, and change the two paths:
-
-```python
-TARGET_IMAGE = "path/to/your-goal.png"
-SOURCE_DOC   = "path/to/your-source.pdf"
-```
-
-Re-run. The whole workflow retargets. Try:
-
-- A Slack thread screenshot + a meeting transcript → action-item extractor
-- A finished report PDF + raw interview notes → report-drafting workflow
-- A filled-out form screenshot + a source database dump → form-filling agent
-
-## What this notebook deliberately doesn't teach
+### What this notebook deliberately doesn't teach
 
 - **Prompt caching.** Production workflows should use `cache_control` blocks on Anthropic and automatic caching on OpenAI/Gemini for 75–90% discounts on repeated context. Out of scope for the primer.
 - **Streaming.** Blocking calls only, for simplicity.
@@ -159,7 +158,15 @@ Re-run. The whole workflow retargets. Try:
 
 Pointers to all four are in the Citations cell at the end of the notebook.
 
-## License and attribution
+### Feedback and contributions
+
+Issues and pull requests welcome. If you build something interesting with a swapped-in source document, we'd love to see it.
+
+---
+
+**© 2026 CompleteTech LLC** — [complete.tech](https://complete.tech)
+
+## License
 
 Source code is licensed under the **MIT License**. See [LICENSE](LICENSE).
 
@@ -167,10 +174,20 @@ The **method and teaching material** — the integration and pedagogical sequenc
 
 The individual prompt engineering techniques are drawn from published research and vendor documentation cited in the final cell of the notebook. This lesson's contribution is the *integration* of those techniques into a single repeatable methodology.
 
-## Feedback and contributions
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
 
-Issues and pull requests welcome. If you build something interesting with a swapped-in source document, we'd love to see it.
-
----
-
-**© 2026 CompleteTech LLC** — [complete.tech](https://complete.tech)
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

@@ -1,0 +1,83 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+ "inputs": {
+  "description": "Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.",
+  "icon_sha256": null,
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": null,
+  "owner": "CompleteTech-LLC",
+  "repo": "build-ai-workflows-in-5-steps",
+  "topics": [
+   "anthropic",
+   "complete-tech",
+   "education",
+   "jupyter",
+   "llm",
+   "openai",
+   "prompt-engineering",
+   "tutorial"
+  ],
+  "type": "tutorial",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 74878,
+   "chips": [
+    {
+     "box": [
+      520,
+      235.8,
+      195.4,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Jupyter Notebook"
+    },
+    {
+     "box": [
+      727.4,
+      235.8,
+      146.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Python 3.10+"
+    },
+    {
+     "box": [
+      885.5,
+      235.8,
+      155.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "3 AI Providers"
+    }
+   ],
+   "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+   "icon_source": "brand-logo",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1207910712,
+   "scale": 1,
+   "sha256": "b309d8b66e47723cf0683a783d9bf77a04786714918dfea73344058240940eab"
+  },
+  "card.svg": {
+   "bytes": 23355,
+   "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+   "repository_id": 1207910712,
+   "sha256": "5d522103bdce2dedb847c7891b22451739a87f7ee6dffe5a00bdac53ae56a544"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
