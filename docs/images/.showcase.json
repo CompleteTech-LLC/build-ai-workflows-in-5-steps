@@ -1,9 +1,9 @@
 {
  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+ "fingerprint": "87b75fb58b2d38e8dc4f657e5862b269591f12eb364516c21bb5cc3475124127",
  "inputs": {
   "description": "Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.",
-  "icon_sha256": null,
+  "icon_sha256": "ddd7b6d0f1342bffb4fb91b6e56b27fb5902ccd47886e69c29be06c5d1c441dc",
   "language": "Python",
   "license": "MIT",
   "override_sha256": null,
@@ -71,10 +71,10 @@
    "sha256": "b309d8b66e47723cf0683a783d9bf77a04786714918dfea73344058240940eab"
   },
   "card.svg": {
-   "bytes": 23355,
-   "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+   "bytes": 22013,
+   "fingerprint": "87b75fb58b2d38e8dc4f657e5862b269591f12eb364516c21bb5cc3475124127",
    "repository_id": 1207910712,
-   "sha256": "5d522103bdce2dedb847c7891b22451739a87f7ee6dffe5a00bdac53ae56a544"
+   "sha256": "838c9d552e28fa0f1f5efabd9724136f247756dfdbd8abd2571692981060f2f0"
   }
  },
  "schema": 1,
