@@ -1,22 +1,68 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.",
+   "icon_sha256": "9a6644af9bd63536a0e2dfe893273efe1e22f8b5ba398951d72452277ae38533",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "d496545c9ea0eec80fc16af43ddb62cd0aa29719b40faaa772a1120b9129d7a7",
+   "owner": "CompleteTech-LLC",
+   "repo": "build-ai-workflows-in-5-steps",
+   "topics": [
+    "anthropic",
+    "complete-tech",
+    "completetech",
+    "education",
+    "jupyter",
+    "llm",
+    "openai",
+    "prompt-engineering",
+    "python",
+    "tutorial"
+   ],
+   "type": "tutorial",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "cfef6f0a61f65ede57299a8d3d1611cad745a2eeee2d572b9d679e9251d78dfd"
+   },
+   "assets/reference_workflow.png": {
+    "sha256": "5c00c483c38ac62f5cd1396926393b80fef209efe34bd0dcce1e1a8e49e75364"
+   },
+   "docs/images/banner.png": {
+    "sha256": "f1c83adccc812fe3d12229e524c93e77042d59f5552f9ef1483e6de4602e4391"
+   },
+   "docs/images/card.svg": {
+    "sha256": "d449692bd2b0cdb4cab52b2a6cdf91874d0ba2e7544b072dc9fc30ceec434de6"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "e89164d90a3a00f709f55b10e47c7d1679df79623fba4d732217fb3f2c494e1c",
  "inputs": {
   "description": "Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.",
-  "icon_sha256": null,
+  "icon_sha256": "9a6644af9bd63536a0e2dfe893273efe1e22f8b5ba398951d72452277ae38533",
   "language": "Python",
   "license": "MIT",
-  "override_sha256": null,
+  "override_sha256": "d496545c9ea0eec80fc16af43ddb62cd0aa29719b40faaa772a1120b9129d7a7",
   "owner": "CompleteTech-LLC",
   "repo": "build-ai-workflows-in-5-steps",
   "topics": [
    "anthropic",
    "complete-tech",
+   "completetech",
    "education",
    "jupyter",
    "llm",
    "openai",
    "prompt-engineering",
+   "python",
    "tutorial"
   ],
   "type": "tutorial",
@@ -24,57 +70,79 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 74878,
+   "bytes": 109234,
    "chips": [
     {
      "box": [
       520,
-      235.8,
-      195.4,
+      237.2,
+      197.4,
       38
      ],
      "kind": "key",
-     "source": "cli",
-     "text": "Jupyter Notebook"
+     "source": "override",
+     "text": "Three AI providers"
     },
     {
      "box": [
-      727.4,
-      235.8,
-      146.1,
+      729.4,
+      237.2,
+      96.1,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Python 3.10+"
+     "source": "meta",
+     "text": "Python"
     },
     {
      "box": [
-      885.5,
-      235.8,
-      155.1,
+      837.5,
+      237.2,
+      63.6,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "3 AI Providers"
+     "source": "license",
+     "text": "MIT"
     }
    ],
-   "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
-   "icon_source": "brand-logo",
+   "fingerprint": "e89164d90a3a00f709f55b10e47c7d1679df79623fba4d732217fb3f2c494e1c",
+   "icon_source": "repo",
    "px": [
-    1280,
-    360
+    2560,
+    720
    ],
    "repository_id": 1207910712,
-   "scale": 1,
-   "sha256": "b309d8b66e47723cf0683a783d9bf77a04786714918dfea73344058240940eab"
+   "scale": 2,
+   "sha256": "f1c83adccc812fe3d12229e524c93e77042d59f5552f9ef1483e6de4602e4391"
   },
   "card.svg": {
-   "bytes": 23355,
-   "fingerprint": "696356c9049a6becd40fcc5b313f818a8163b0630f132ac154907c3ee7eb2885",
+   "bytes": 23630,
+   "fingerprint": "e89164d90a3a00f709f55b10e47c7d1679df79623fba4d732217fb3f2c494e1c",
    "repository_id": 1207910712,
-   "sha256": "5d522103bdce2dedb847c7891b22451739a87f7ee6dffe5a00bdac53ae56a544"
+   "sha256": "d449692bd2b0cdb4cab52b2a6cdf91874d0ba2e7544b072dc9fc30ceec434de6"
+  }
+ },
+ "provenance": {
+  "fingerprint": "e89164d90a3a00f709f55b10e47c7d1679df79623fba4d732217fb3f2c494e1c",
+  "first_run_at": "2026-12-28T23:02:56Z",
+  "last_changed_at": "2026-12-28T23:02:56Z",
+  "last_run_at": "2026-12-28T23:02:56Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/reference_workflow.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC/build-ai-workflows-in-5-steps",
+   "kind": "repo"
   }
  },
  "schema": 1,
